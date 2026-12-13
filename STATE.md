@@ -1,12 +1,12 @@
-Updated: 2026-12-13T11:42:19.000Z
+Updated: 2026-12-13T11:44:03.796Z
 Status: active
-Last verified: 2026-12-13T11:42:19.000Z (C1-C3 evidence at 51045cc; evaluator verdict pending)
+Last verified: none
 Current focus: evaluator handoff
 Next action: evaluator verifies C1-C3; operator handles acceptance and landing; nothing pushed
 Checks: C1 unit 60/60 and page e2e 215/215; C2 mobile 264/264 with 48 screenshots; C3 ./checks.sh PASS, five-file source diff, no server.mjs change, no dependency
 Blockers: none
 Decisions needed: none
-Spend: $0.26
+Spend: $0.29
 
 ## Notes
 
@@ -27,4 +27,4 @@ Spend: $0.26
 - One host quirk seen during the run, now gone: Node's family autoselection intermittently
   timed out connecting to the host's own LAN IPv4 address; a later plain run connects and
   passes without a flag.
-- 2026-12-13T11:36:24.055Z session stopped (goal active, 45156 tokens, 60s)
+- 2026-12-13T11:44:03.796Z session stopped (goal complete, 76410 tokens, 249s)
