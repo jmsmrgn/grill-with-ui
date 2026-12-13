@@ -1,12 +1,12 @@
-Updated: 2026-12-13T10:56:00Z
+Updated: 2026-12-13T10:54:33.243Z
 Status: active
-Last verified: 2026-12-13T10:56:00Z
+Last verified: none
 Current focus: C3 evidence
 Next action: hand to the evaluator; nothing pushed
 Checks: C1 unit 60/60 and page e2e 215/215; C2 mobile 264/264; C3 diff-check exit 0
 Blockers: none
 Decisions needed: none
-Spend: $0.00
+Spend: $0.25
 
 ## Notes
 
@@ -23,3 +23,4 @@ Spend: $0.00
 - One host quirk seen during the run, now gone: Node's family autoselection intermittently
   timed out connecting to the host's own LAN IPv4 address; a later plain run connects and
   passes without a flag.
+- 2026-12-13T10:54:33.243Z session stopped (goal complete, 461920 tokens, 3103s)
